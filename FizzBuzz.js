@@ -1,4 +1,6 @@
-for (let number = 1; number <= 100; number++) {
+let number = 1;
+
+for (; number <= 100;) {
 
     if (number % 15 === 0) {
         console.log("FizzBuzz");
@@ -13,5 +15,7 @@ for (let number = 1; number <= 100; number++) {
         console.log(number);
     }
 
+    number = number + 1;
+    
 }
 
